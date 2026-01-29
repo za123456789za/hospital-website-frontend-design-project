@@ -1,0 +1,948 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header {
+    background-color: #1e90ff;
+    color: white;
+    padding: 10px 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+main {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+footer {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Sayfalar için görünürlük kontrolü */
+section {
+    display: none;
+}
+
+section:target {
+    display: block;
+}
+
+/* Asistanlar sayfasının ana stili */
+#asistanlar {
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+.asistanlar-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.asistan-kutu {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.asistan-kutu h3 {
+    color: #1e90ff;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.asistan-kutu p {
+    font-size: 1em;
+    margin: 5px 0;
+}
+
+.asistan-kutu p strong {
+    color: #333;
+}
+
+/* Öğretim Üyeleri Sayfası */
+#ogretim-uyeleri {
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+.ogretim-uyeleri-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.ogretim-kutu {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ogretim-kutu h3 {
+    color: #1e90ff;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.ogretim-kutu p {
+    font-size: 1em;
+    margin: 5px 0;
+}
+
+.ogretim-kutu p strong {
+    color: #333;
+}
+
+#bolumler {
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+#bolumler h2 {
+    text-align: center;
+    color: #1e90ff;
+    margin-bottom: 20px;
+}
+
+.bolum-kutu {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.bolum-kutu h3 {
+    color: #1e90ff;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.bolum-kutu p {
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.bolum-kutu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.bolum-kutu ul li {
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+
+.bolum-kutu ul li strong {
+    color: #333;
+}
+
+
+/* Duyurular kısmını alt alta sıralamak için güncellenmiş stil */
+#duyurular {
+  padding: 2rem 0;
+  background-color: #f9f9f9;
+  margin-top: 2rem;
+}
+
+#duyurular h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #4a90e2;
+  margin-bottom: 1rem;
+}
+
+.announcements-container {
+  display: flex;
+  flex-direction: column; 
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.announcement-card {
+  background-color: #e8f4fc;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.announcement-card h3 {
+  font-size: 1.25rem;
+  color: #4a90e2;
+  margin-bottom: 0.75rem;
+}
+
+.announcement-card p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+
+  
+  .slider-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slider {
+    display: flex;
+    transition: 0.5s ease;
+}
+
+.slider .slide {
+    min-width: 100%;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+/* Genel Stil Ayarları */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+  }
+  
+  h1, h2, h3 {
+    font-family: 'Arial', sans-serif;
+    color: #2a2a2a;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  /* Ana Sayfa */
+  #anasayfa {
+    background: #4CAF50;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  #anasayfa main {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  #anasayfa img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Navbar */
+  .navbar {
+    background-color: #333;
+    padding: 15px;
+  }
+  
+  .navbar .logo h1 {
+    color: white;
+    font-size: 1.8rem;
+    margin: 0;
+  }
+  
+  .navbar nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .navbar nav ul li {
+    list-style: none;
+  }
+  
+  .navbar nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+  }
+  
+  .navbar nav ul li a:hover {
+    color: #4CAF50;
+  }
+  
+  /* Asistanlar Sayfası */
+  .asistanlar-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 30px 0;
+  }
+  
+  .asistan-kutu {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .asistan-kutu h3 {
+    margin-bottom: 10px;
+  }
+  
+  .asistan-kutu p {
+    font-size: 1rem;
+  }
+  
+  .asistan-kutu p strong {
+    color: #4CAF50;
+  }
+  
+  /* Bölümler Sayfası */
+  .bolum-kutu {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .bolum-kutu h3 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .bolum-kutu ul {
+    margin-top: 10px;
+  }
+  
+  .bolum-kutu li {
+    margin-bottom: 5px;
+  }
+  
+  /* Duyurular */
+  .announcement-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+  }
+  
+  .announcement-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+  
+  .announcement-card p {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+  }
+  
+  footer p {
+    font-size: 1rem;
+  }
+  
+
+
+
+
+
+
+  @media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .navbar ul li {
+        margin: 10px 0;
+    }
+
+    #anasayfa h2 {
+        font-size: 24px;
+    }
+
+    #anasayfa p {
+        font-size: 16px;
+    }
+
+    #anasayfa img {
+        max-width: 100%;
+    }
+}
+
+/* Tablet cihazlar (landscape) */
+@media (max-width: 1024px) {
+    .navbar {
+        flex-direction: row;
+    }
+
+    #anasayfa h2 {
+        font-size: 30px;
+    }
+
+    #anasayfa p {
+        font-size: 18px;
+    }
+}
+
+/* Masaüstü ve büyük ekranlar */
+@media (min-width: 1025px) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    #anasayfa h2 {
+        font-size: 36px;
+    }
+
+    #anasayfa p {
+        font-size: 20px;
+    }
+}
+
+/* Başarılar kısmını duyurular gibi kutularda göstermek için CSS */
+#basarilar {
+  padding: 2rem 0;
+  background-color: #f9f9f9;
+  margin-top: 2rem;
+}
+
+#basarilar h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #4a90e2;
+  margin-bottom: 1rem;
+}
+
+.basari-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.basari-kutu {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.basari-kutu h3 {
+  font-size: 1.25rem;
+  color: #333;
+  margin-bottom: 0.75rem;
+}
+
+.basari-kutu p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+
+
+/* Genel stil ayarları */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+
+#quiz {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  text-align: center;
+  color: #4a90e2;
+}
+
+header p {
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+}
+
+.quiz-container {
+  margin-top: 20px;
+}
+
+.question {
+  margin-bottom: 20px;
+}
+
+.question-text {
+  font-size: 18px;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #555;
+}
+
+button {
+  background-color: #4a90e2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #357ab7;
+}
+
+.results-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.results-container h2 {
+  font-size: 24px;
+  color: #4a90e2;
+}
+
+.results-container p {
+  font-size: 18px;
+  color: #333;
+}
+
+
+
+
+
+/* Genel Stil */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 20px 0;
+  background-color: #005a8f;
+  color: #fff;
+}
+
+/* Görev Ekleme Formu */
+.task-form {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.task-form input[type="text"],
+.task-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.task-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #005a8f;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background-color: #004070;
+}
+
+/* Görev Listesi */
+.task-list {
+  width: 90%;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* Görev Kartı */
+.task-card {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-card h3 {
+  margin: 0 0 10px;
+}
+
+.task-card p {
+  margin: 0 0 10px;
+  color: #555;
+}
+
+/* Butonlar */
+.task-card .buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.task-card button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.task-card button.delete-task {
+  background-color: #ff5c5c;
+  color: white;
+}
+
+.task-card button.edit-task {
+  background-color: #005a8f;
+  color: white;
+}
+
+.task-card button:hover {
+  opacity: 0.8;
+}
+
+/* Silme Butonu */
+.task-card button.delete-task {
+  background-color: #ff5c5c;
+}
+
+.task-card button.delete-task:hover {
+  background-color: #e60000;
+}
+
+/* Düzenleme Butonu */
+.task-card button.edit-task {
+  background-color: #005a8f;
+}
+
+.task-card button.edit-task:hover {
+  background-color: #004070;
+}
+
+
+
+
+
+
+/* Style for Announcement Slider */
+.announcement-slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  margin-top: 20px;
+}
+
+.slider-item {
+  width: 100%;
+  padding: 20px;
+  background-color: #0c2238;
+  margin: 10px 0;
+  border-radius: 5px;
+  display: none;  /* Hide all items initially */
+}
+
+.slider-item h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.slider-item p {
+  font-size: 14px;
+}
+
+.active {
+  display: block;  /* Show only the active slide */
+}
+
+
+
+
+
+
+#assistantForm {
+  margin-bottom: 20px;
+}
+
+#calendar {
+  margin-top: 20px;
+}
+
+.day-entry {
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 5px;
+}
+
+
+/* Genel Stil Ayarları */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+h3 {
+  text-align: center;
+  color: #333;
+}
+
+/* Form Düzeni */
+#assistantForm {
+  background-color: white;
+  width: 40%;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#assistantForm label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+#assistantForm input, #assistantForm select {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+#assistantForm button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#assistantForm button:hover {
+  background-color: #45a049;
+}
+
+/* Takvim Görünümü */
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.day-entry {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.day-entry:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+.day-entry h4 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+.day-entry p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Popup stili */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+}
+
+.popup-content h4 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.popup-content p {
+  font-size: 14px;
+  color: #777;
+}
+
+.popup-close {
+  margin-top: 15px;
+  background-color: #f44336;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.popup-close:hover {
+  background-color: #e53935;
+}
+
+
+
+#calendarContainer {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #f2f2f2;
+}
